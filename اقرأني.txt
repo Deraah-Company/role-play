@@ -1,0 +1,14 @@
+مسيرة البائع — لعبة رول بلاي مبيعات
+
+للتشغيل: افتح sales-roleplay.html في Chrome أو Edge. الملف فيه كل حاجة (الصور والأصوات والسيناريو)، ومش محتاج نت غير للخط.
+
+محتويات الفولدر:
+- sales-roleplay.html ......... اللعبة كاملة في ملف واحد
+- assets/scenario.json ........ السيناريو (من Google AI Studio): ٣ حلقات، ٣٢ نهاية، ١٧٦ جملة
+- assets/audio/ ............... ١٧٦ صوت (من Google AI Studio) — اسم كل ملف = رقم الجملة في السيناريو
+- assets/characters/ .......... ٤ شخصيات × ١٢ وضعية، مقصوصة بخلفية شفافة (من Gemini)
+- assets/background.jpg ....... خلفية المحل (من Gemini)
+- assets/gemini-sheets/ ....... الصور الأصلية من Gemini قبل القص
+
+الأصوات:
+- البائع: Achird | أبو سعد: Neno | تركي: Mako | أم نورة: Sulafat
